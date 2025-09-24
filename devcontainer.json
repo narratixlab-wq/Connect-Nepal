@@ -1,0 +1,17 @@
+{
+    "image": "mcr.microsoft.com/devcontainers/java:1.8-21-bullseye",
+    "features": {
+        "ghcr.io/devcontainers/features/android-environment:1": {}
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "vscjava.vscode-java-pack",
+                "naco-siren.gradle-language",
+                "adelphes.android-dev-ext"
+            ]
+        }
+    },
+    "forwardPorts": [8080],
+    "postCreateCommand": "echo 'Connect Nepal Android environment ready!'"
+}
